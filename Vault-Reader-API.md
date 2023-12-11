@@ -106,6 +106,8 @@ returns the numerical value of _modifier_
 
 for 1.6 Attack Speed returns 1.6
 
+for Size 15 returns 15
+
 for 15% Undead Damage returns 15
 
 for Poison IV Cloud returns 4
