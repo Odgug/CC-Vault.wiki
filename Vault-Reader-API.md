@@ -165,4 +165,26 @@ note: null does not mean it has been checked as a valid modifier, it just means 
 
 "regular" means its none of the above
 
+### Inscription reading functions
 
+int getCompletion()
+
+returns the completion percentage as an int (same as displayed in the tooltip)
+
+5% completion returns 5
+# 
+
+double getInstability() 
+
+returns the instability percentage as a double (same as displayed in the tooltip)
+
+3.5% instability returns 3.5
+
+# 
+string getRoom()
+
+returns the room name as a string (same as displayed in the tooltip)
+
+if there is no room returns "Empty"
+
+1x Crystal Caves returns "Crystal Caves"
