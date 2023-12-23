@@ -179,6 +179,12 @@ double getInstability()
 returns the instability percentage as a double (same as displayed in the tooltip)
 
 3.5% instability returns 3.5
+# 
+int getTime()
+
+returns the inscription time in seconds
+
+1:32 returns 92
 
 # 
 string getRoom()
