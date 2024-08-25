@@ -165,6 +165,11 @@ note: null does not mean it has been checked as a valid modifier, it just means 
 
 "regular" means its none of the above
 
+### Jewel specific functions
+int getUsedFreeCuts()
+
+returns the amount of times the jewel has been cut
+
 ### Inscription reading functions
 
 int getCompletion()
